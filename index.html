@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Weather App 🌤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Advanced Weather App 🌤️</h2>
+
+        <button id="theme-toggle">🌙 Dark Mode</button>
+        <input type="text" id="city" placeholder="Enter city name">
+        <div class="btn-group">
+            <button onclick="getWeather()">Search</button>
+            <button onclick="getLocationWeather()">📍 My Location</button>
+            <button onclick="startVoice()">🎤 Voice</button>
+        </div>
+        <div id="loader" class="loader"></div>
+        <div id="result" class="result"></div>
+        <div id="forecast" class="forecast"></div>
+
+        <div class="chat-container">
+            <h3>Ask AI 🤖</h3>
+            <input type="text" id="chat-input" placeholder="Ask something...">
+            <button onclick="sendChat()">Send</button>
+            <div id="chat-messages" class="chat-messages"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

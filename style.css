@@ -1,0 +1,130 @@
+/* General */
+
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    transition: background 0.5s;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    transition: background 0.5s, color 0.5s;
+}
+
+
+/* Buttons and Inputs */
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 4px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #4CAF50;
+    color: white;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+
+/* Loader */
+
+.loader {
+    display: none;
+    margin: 10px auto;
+    width: 40px;
+    height: 40px;
+    border: 5px solid #ddd;
+    border-top: 5px solid #4CAF50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+
+/* Forecast */
+
+.forecast {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+
+/* AI Chat */
+
+.chat-container {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.chat-messages {
+    height: 150px;
+    overflow-y: auto;
+    margin-top: 10px;
+    text-align: left;
+    background: #f1f1f1;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+/* Dark Mode */
+
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode .container {
+    background: #1e1e1e;
+}
+
+.dark-mode input {
+    background: #333;
+    color: white;
+}
+
+.dark-mode button {
+    background: #2e7d32;
+}
+
+.dark-mode .chat-messages {
+    background: #333;
+}
+
+
+/* Animations */
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@media(max-width: 400px) {
+    .container {
+        width: 90%;
+    }
+}
